@@ -1,0 +1,55 @@
+{
+  "name": "receiptedit-coda-pack",
+  "version": "1.0.0",
+  "description": "Coda Pack for ReceiptEdit: US sales tax by state and ZIP, invoice and receipt totals, and invoice and receipt PDFs from your Coda docs.",
+  "main": "pack.ts",
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "test": "mocha --require tsx/cjs \"test/**/*.test.ts\"",
+    "validate": "coda validate pack.ts",
+    "build": "coda build pack.ts",
+    "check": "npm run typecheck && npm test && npm run validate && npm run build"
+  },
+  "keywords": [
+    "coda",
+    "coda-pack",
+    "superhuman-docs",
+    "receiptedit",
+    "invoice",
+    "receipt",
+    "sales-tax",
+    "pdf"
+  ],
+  "author": "ReceiptEdit <hello@receiptedit.com> (https://receiptedit.com/developers)",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@superhuman/plugins-sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^26.6.12",
+    "@types/sinon": "^22.0.2",
+    "mocha": "^12.0.3",
+    "sinon": "^22.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "allowScripts": {
+    "isolated-vm@6.0.2": true,
+    "esbuild@0.28.2": true
+  },
+  "private": true,
+  "homepage": "https://receiptedit.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/receiptedit/receiptedit-coda-pack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/receiptedit/receiptedit-coda-pack/issues",
+    "email": "hello@receiptedit.com"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

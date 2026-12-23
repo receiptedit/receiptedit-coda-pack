@@ -1,0 +1,7 @@
+node_modules/
+_upload_build/
+*.log
+.DS_Store
+# Secrets written by the coda CLI. Never commit these.
+.coda.json
+.coda-credentials.json

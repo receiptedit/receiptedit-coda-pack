@@ -1,0 +1,32 @@
+### npx coda execute test/live_pack.ts InvoiceTotals Website design | 2 | 100,Hosting | 1 | 50 8.25 10 5
+{
+  total: 264.8,
+  currency: 'USD',
+  subtotal: 250,
+  discount: 10,
+  tax: 19.8,
+  shipping: 5,
+  tip: 0,
+  amountPaid: 0,
+  balanceDue: 264.8,
+  pricesIncludeTax: false,
+  documentType: 'invoice',
+  taxes: [ { label: 'Tax', rate: 8.25, amount: 19.8, taxableAmount: 240 } ],
+  lines: [
+    {
+      description: 'Website design',
+      quantity: 2,
+      unitPrice: 100,
+      discount: 0,
+      amount: 200
+    },
+    {
+      description: 'Hosting',
+      quantity: 1,
+      unitPrice: 50,
+      discount: 0,
+      amount: 50
+    }
+  ]
+}
+exit 0

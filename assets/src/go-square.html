@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+.sq { width: 1200px; height: 1200px; background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 55%, #3b82f6 100%); color: #fff; padding: 90px; display: flex; flex-direction: column; justify-content: center; gap: 48px; }
+.sq .top { display: flex; align-items: center; gap: 30px; }
+.sq .top img { width: 150px; height: 150px; }
+.sq h1 { font-size: 76px; font-weight: 800; }
+.sq p { font-size: 36px; line-height: 1.35; }
+.sq .card { color: #1f2937; }
+.sq .kv { font-size: 26px; padding: 22px 28px; }
+.sq .kv .total { font-size: 32px; }
+.sq .formula { font-size: 26px; }
+</style></head><body>
+<div class="sq">
+  <div class="top"><img src="../logo-512.png" alt=""><h1>ReceiptEdit</h1></div>
+  <p>Sales tax by state or ZIP code, invoice totals, and PDF invoices and receipts from your own data.</p>
+  <div class="formula"><span class="fn">SalesTaxByZip</span>(<span class="str">"98101"</span>).CombinedRatePercent &rarr; <span class="num">10.55</span></div>
+  <div class="card">
+    <h3 style="font-size:24px">Invoice totals (USD), example</h3>
+    <div class="kv">
+      <span class="k">Subtotal</span><span class="v">250.00</span>
+      <span class="k">Discount</span><span class="v">-10.00</span>
+      <span class="k">Tax 8.25%</span><span class="v">19.80</span>
+      <span class="k">Shipping</span><span class="v">5.00</span>
+      <span class="k total">Total</span><span class="v total">264.80</span>
+    </div>
+  </div>
+</div>
+</body></html>

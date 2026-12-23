@@ -1,0 +1,33 @@
+### npx coda execute test/live_pack.ts SalesTaxByZip 98101
+{
+  zip: '98101',
+  state: 'Washington',
+  stateCode: 'WA',
+  combinedRatePercent: 10.55,
+  stateRatePercent: 6.5,
+  countyRatePercent: undefined,
+  cityRatePercent: 4.05,
+  specialRatePercent: undefined,
+  zip5RatePercent: 10.55,
+  jurisdiction: 'Washington; SEATTLE (WA location 1726)',
+  mixed: false,
+  localTaxesIncluded: true,
+  accuracy: 'zip_plus_4',
+  accuracyNote: "From the state's official rate and boundary files. Shares are the part of the ZIP's ZIP+4 codes in each area.",
+  ratesAsOf: '2026-12-19',
+  note: "General sales tax rate for most goods. Food, lodging, vehicles and some services can have other rates. For a filing or an audit, check the state's own lookup for the exact address.",
+  rates: [
+    {
+      jurisdiction: 'Washington; SEATTLE (WA location 1726)',
+      combinedRatePercent: 10.55,
+      stateRatePercent: 6.5,
+      countyRatePercent: undefined,
+      cityRatePercent: 4.05,
+      specialRatePercent: undefined,
+      localRatePercent: undefined,
+      share: 1
+    }
+  ],
+  attribution: 'Data by ReceiptEdit (https://receiptedit.com). Attribution required.'
+}
+exit 0

@@ -1,0 +1,3 @@
+### npx coda execute test/live_pack.ts LineItem Website design 1 1200
+{"description":"Website design","quantity":1,"unit_price":1200}
+exit 0

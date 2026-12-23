@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>
+<div class="shot">
+  <div class="head"><img src="../logo-512.png" alt=""><h2>Make a PDF invoice from a button</h2><span class="tag">Example doc</span></div>
+  <p class="lead">Connect your free ReceiptEdit API key once. Each press makes the PDF and saves its link in the row.</p>
+  <div class="card">
+    <h3>Invoices</h3>
+    <table>
+      <tr><th>Order</th><th>Client</th><th class="num">Tax %</th><th class="num">Total</th><th>Make</th><th>PDF (link works 24 hours)</th></tr>
+      <tr><td>NW-1040</td><td>Contoso Ltd</td><td class="num">8.25</td><td class="num">1,299.00</td><td><span class="btn">Make invoice PDF</span></td><td><span class="link">receiptedit.com/api/v1/files/...</span></td></tr>
+      <tr><td>NW-1041</td><td>Adventure Works</td><td class="num">10.55</td><td class="num">197.88</td><td><span class="btn">Make invoice PDF</span></td><td><span class="link">receiptedit.com/api/v1/files/...</span></td></tr>
+      <tr><td>NW-1042</td><td>Tailspin Toys</td><td class="num">0</td><td class="num">450.00</td><td><span class="btn">Make invoice PDF</span></td><td class="note">Not made yet</td></tr>
+    </table>
+  </div>
+  <div class="formula" style="line-height:1.7">
+    Button action:<br>
+    <span class="fn">ModifyRows</span>(thisRow, thisRow.PDF,<br>
+    &nbsp;&nbsp;<span class="fn">CreateInvoice</span>(thisRow.Items.Line, thisRow.Client, taxRate: thisRow.[Tax %],<br>
+    &nbsp;&nbsp;&nbsp;&nbsp;idempotencyKey: thisRow.Order))
+  </div>
+  <p class="note">The idempotency key is the order number, so a second press within 24 hours gives back the same invoice instead of making another one. Your business details come from your ReceiptEdit account.</p>
+</div>
+</body></html>

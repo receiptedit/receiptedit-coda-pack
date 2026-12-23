@@ -1,0 +1,504 @@
+### npx coda execute test/live_pack.ts SalesTaxRates
+[
+  {
+    state: 'Alabama',
+    stateCode: 'AL',
+    slug: 'alabama',
+    stateRatePercent: 4,
+    avgCombinedRatePercent: 9.46,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.revenue.alabama.gov/sales-use/tax-rates/'
+  },
+  {
+    state: 'Alaska',
+    stateCode: 'AK',
+    slug: 'alaska',
+    stateRatePercent: 0,
+    avgCombinedRatePercent: 1.82,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.commerce.alaska.gov/web/dcra/OfficeoftheStateAssessor/AlaskaSalesTaxInformation'
+  },
+  {
+    state: 'Arizona',
+    stateCode: 'AZ',
+    slug: 'arizona',
+    stateRatePercent: 5.6,
+    avgCombinedRatePercent: 8.54,
+    rateLabel: 'State retail TPT rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.azdor.gov/'
+  },
+  {
+    state: 'Arkansas',
+    stateCode: 'AR',
+    slug: 'arkansas',
+    stateRatePercent: 6.5,
+    avgCombinedRatePercent: 9.48,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.dfa.arkansas.gov/'
+  },
+  {
+    state: 'California',
+    stateCode: 'CA',
+    slug: 'california',
+    stateRatePercent: 7.25,
+    avgCombinedRatePercent: 9.03,
+    rateLabel: 'Statewide minimum rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://cdtfa.ca.gov/taxes-and-fees/sales-use-tax-rates.htm'
+  },
+  {
+    state: 'Colorado',
+    stateCode: 'CO',
+    slug: 'colorado',
+    stateRatePercent: 2.9,
+    avgCombinedRatePercent: 7.89,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://tax.colorado.gov/sales-tax-guide'
+  },
+  {
+    state: 'Connecticut',
+    stateCode: 'CT',
+    slug: 'connecticut',
+    stateRatePercent: 6.35,
+    avgCombinedRatePercent: 6.35,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://portal.ct.gov/DRS'
+  },
+  {
+    state: 'Delaware',
+    stateCode: 'DE',
+    slug: 'delaware',
+    stateRatePercent: 0,
+    avgCombinedRatePercent: 0,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://revenue.delaware.gov/'
+  },
+  {
+    state: 'Florida',
+    stateCode: 'FL',
+    slug: 'florida',
+    stateRatePercent: 6,
+    avgCombinedRatePercent: 6.98,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://floridarevenue.com/'
+  },
+  {
+    state: 'Georgia',
+    stateCode: 'GA',
+    slug: 'georgia',
+    stateRatePercent: 4,
+    avgCombinedRatePercent: 7.56,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://dor.georgia.gov/'
+  },
+  {
+    state: 'Hawaii',
+    stateCode: 'HI',
+    slug: 'hawaii',
+    stateRatePercent: 4,
+    avgCombinedRatePercent: 4.5,
+    rateLabel: 'State GET base rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://tax.hawaii.gov/get/'
+  },
+  {
+    state: 'Idaho',
+    stateCode: 'ID',
+    slug: 'idaho',
+    stateRatePercent: 6,
+    avgCombinedRatePercent: 6.03,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://tax.idaho.gov/'
+  },
+  {
+    state: 'Illinois',
+    stateCode: 'IL',
+    slug: 'illinois',
+    stateRatePercent: 6.25,
+    avgCombinedRatePercent: 8.98,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://tax.illinois.gov/research/taxrates/sales-tax-rate-machine-readable-files.html'
+  },
+  {
+    state: 'Indiana',
+    stateCode: 'IN',
+    slug: 'indiana',
+    stateRatePercent: 7,
+    avgCombinedRatePercent: 7,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.in.gov/dor/'
+  },
+  {
+    state: 'Iowa',
+    stateCode: 'IA',
+    slug: 'iowa',
+    stateRatePercent: 6,
+    avgCombinedRatePercent: 6.94,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://revenue.iowa.gov/'
+  },
+  {
+    state: 'Kansas',
+    stateCode: 'KS',
+    slug: 'kansas',
+    stateRatePercent: 6.5,
+    avgCombinedRatePercent: 8.71,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.ksrevenue.gov/faqs-taxsales.html'
+  },
+  {
+    state: 'Kentucky',
+    stateCode: 'KY',
+    slug: 'kentucky',
+    stateRatePercent: 6,
+    avgCombinedRatePercent: 6,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://revenue.ky.gov/'
+  },
+  {
+    state: 'Louisiana',
+    stateCode: 'LA',
+    slug: 'louisiana',
+    stateRatePercent: 5,
+    avgCombinedRatePercent: 10.13,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://revenue.louisiana.gov/tax-education-and-faqs/faqs/sales-tax/what-is-the-sales-tax-rate-in-louisiana/'
+  },
+  {
+    state: 'Maine',
+    stateCode: 'ME',
+    slug: 'maine',
+    stateRatePercent: 5.5,
+    avgCombinedRatePercent: 5.5,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.maine.gov/revenue/'
+  },
+  {
+    state: 'Maryland',
+    stateCode: 'MD',
+    slug: 'maryland',
+    stateRatePercent: 6,
+    avgCombinedRatePercent: 6,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.marylandtaxes.gov/'
+  },
+  {
+    state: 'Massachusetts',
+    stateCode: 'MA',
+    slug: 'massachusetts',
+    stateRatePercent: 6.25,
+    avgCombinedRatePercent: 6.25,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.mass.gov/orgs/massachusetts-department-of-revenue'
+  },
+  {
+    state: 'Michigan',
+    stateCode: 'MI',
+    slug: 'michigan',
+    stateRatePercent: 6,
+    avgCombinedRatePercent: 6,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.michigan.gov/treasury'
+  },
+  {
+    state: 'Minnesota',
+    stateCode: 'MN',
+    slug: 'minnesota',
+    stateRatePercent: 6.875,
+    avgCombinedRatePercent: 8.14,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.revenue.state.mn.us/guide/taxes-and-rates'
+  },
+  {
+    state: 'Mississippi',
+    stateCode: 'MS',
+    slug: 'mississippi',
+    stateRatePercent: 7,
+    avgCombinedRatePercent: 7.06,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.dor.ms.gov/business/sales-use-tax/sales-tax-rates'
+  },
+  {
+    state: 'Missouri',
+    stateCode: 'MO',
+    slug: 'missouri',
+    stateRatePercent: 4.225,
+    avgCombinedRatePercent: 8.44,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://dor.mo.gov/taxation/business/tax-types/sales-use/reduction-on-food.html'
+  },
+  {
+    state: 'Montana',
+    stateCode: 'MT',
+    slug: 'montana',
+    stateRatePercent: 0,
+    avgCombinedRatePercent: 0,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://mtrevenue.gov/'
+  },
+  {
+    state: 'Nebraska',
+    stateCode: 'NE',
+    slug: 'nebraska',
+    stateRatePercent: 5.5,
+    avgCombinedRatePercent: 6.98,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://revenue.nebraska.gov/'
+  },
+  {
+    state: 'Nevada',
+    stateCode: 'NV',
+    slug: 'nevada',
+    stateRatePercent: 6.85,
+    avgCombinedRatePercent: 8.24,
+    rateLabel: 'Statewide minimum rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://tax.nv.gov/'
+  },
+  {
+    state: 'New Hampshire',
+    stateCode: 'NH',
+    slug: 'new-hampshire',
+    stateRatePercent: 0,
+    avgCombinedRatePercent: 0,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://revenue.nh.gov/'
+  },
+  {
+    state: 'New Jersey',
+    stateCode: 'NJ',
+    slug: 'new-jersey',
+    stateRatePercent: 6.625,
+    avgCombinedRatePercent: 6.6,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.nj.gov/treasury/taxation/businesses/salestax/index.shtml'
+  },
+  {
+    state: 'New Mexico',
+    stateCode: 'NM',
+    slug: 'new-mexico',
+    stateRatePercent: 4.875,
+    avgCombinedRatePercent: 7.68,
+    rateLabel: 'State GRT base rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.tax.newmexico.gov/businesses/gross-receipts-overview/'
+  },
+  {
+    state: 'New York',
+    stateCode: 'NY',
+    slug: 'new-york',
+    stateRatePercent: 4,
+    avgCombinedRatePercent: 8.54,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://tax.ny.gov/'
+  },
+  {
+    state: 'North Carolina',
+    stateCode: 'NC',
+    slug: 'north-carolina',
+    stateRatePercent: 4.75,
+    avgCombinedRatePercent: 7.1,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.ncdor.gov/'
+  },
+  {
+    state: 'North Dakota',
+    stateCode: 'ND',
+    slug: 'north-dakota',
+    stateRatePercent: 5,
+    avgCombinedRatePercent: 7.09,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.nd.gov/tax/'
+  },
+  {
+    state: 'Ohio',
+    stateCode: 'OH',
+    slug: 'ohio',
+    stateRatePercent: 5.75,
+    avgCombinedRatePercent: 7.29,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://tax.ohio.gov/'
+  },
+  {
+    state: 'Oklahoma',
+    stateCode: 'OK',
+    slug: 'oklahoma',
+    stateRatePercent: 4.5,
+    avgCombinedRatePercent: 9.06,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://oklahoma.gov/tax/businesses/state-sales-tax-on-food-and-food-ingredients.html'
+  },
+  {
+    state: 'Oregon',
+    stateCode: 'OR',
+    slug: 'oregon',
+    stateRatePercent: 0,
+    avgCombinedRatePercent: 0,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.oregon.gov/DOR/Pages/index.aspx'
+  },
+  {
+    state: 'Pennsylvania',
+    stateCode: 'PA',
+    slug: 'pennsylvania',
+    stateRatePercent: 6,
+    avgCombinedRatePercent: 6.34,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/sales-use-and-hotel-occupancy-tax'
+  },
+  {
+    state: 'Rhode Island',
+    stateCode: 'RI',
+    slug: 'rhode-island',
+    stateRatePercent: 7,
+    avgCombinedRatePercent: 7,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'http://www.tax.ri.gov/'
+  },
+  {
+    state: 'South Carolina',
+    stateCode: 'SC',
+    slug: 'south-carolina',
+    stateRatePercent: 6,
+    avgCombinedRatePercent: 7.49,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://dor.sc.gov/'
+  },
+  {
+    state: 'South Dakota',
+    stateCode: 'SD',
+    slug: 'south-dakota',
+    stateRatePercent: 4.2,
+    avgCombinedRatePercent: 6.11,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://dor.sd.gov/individuals/taxes/sales-use-tax/'
+  },
+  {
+    state: 'Tennessee',
+    stateCode: 'TN',
+    slug: 'tennessee',
+    stateRatePercent: 7,
+    avgCombinedRatePercent: 9.61,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.tn.gov/content/tn/revenue/taxes/sales-and-use-tax/due-dates-and-tax-rates.html'
+  },
+  {
+    state: 'Texas',
+    stateCode: 'TX',
+    slug: 'texas',
+    stateRatePercent: 6.25,
+    avgCombinedRatePercent: 8.2,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://comptroller.texas.gov/'
+  },
+  {
+    state: 'Utah',
+    stateCode: 'UT',
+    slug: 'utah',
+    stateRatePercent: 6.1,
+    avgCombinedRatePercent: 7.42,
+    rateLabel: 'Statewide minimum rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://tax.utah.gov/business/sales-tax/sales/rates/'
+  },
+  {
+    state: 'Vermont',
+    stateCode: 'VT',
+    slug: 'vermont',
+    stateRatePercent: 6,
+    avgCombinedRatePercent: 6.43,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://tax.vermont.gov/'
+  },
+  {
+    state: 'Virginia',
+    stateCode: 'VA',
+    slug: 'virginia',
+    stateRatePercent: 5.3,
+    avgCombinedRatePercent: 5.77,
+    rateLabel: 'Statewide minimum rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.tax.virginia.gov/retail-sales-and-use-tax'
+  },
+  {
+    state: 'Washington',
+    stateCode: 'WA',
+    slug: 'washington',
+    stateRatePercent: 6.5,
+    avgCombinedRatePercent: 9.57,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://dor.wa.gov/'
+  },
+  {
+    state: 'West Virginia',
+    stateCode: 'WV',
+    slug: 'west-virginia',
+    stateRatePercent: 6,
+    avgCombinedRatePercent: 6.6,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://tax.wv.gov/Pages/default.aspx'
+  },
+  {
+    state: 'Wisconsin',
+    stateCode: 'WI',
+    slug: 'wisconsin',
+    stateRatePercent: 5,
+    avgCombinedRatePercent: 5.72,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'https://www.revenue.wi.gov/'
+  },
+  {
+    state: 'Wyoming',
+    stateCode: 'WY',
+    slug: 'wyoming',
+    stateRatePercent: 4,
+    avgCombinedRatePercent: 5.39,
+    rateLabel: 'State general rate',
+    ratesAsOf: '2026-07-01',
+    officialSource: 'http://revenue.wyo.gov/'
+  }
+]
+exit 0

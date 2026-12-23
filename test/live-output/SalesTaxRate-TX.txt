@@ -1,0 +1,17 @@
+### npx coda execute test/live_pack.ts SalesTaxRate TX
+{
+  state: 'Texas',
+  stateCode: 'TX',
+  slug: 'texas',
+  stateRatePercent: 6.25,
+  avgCombinedRatePercent: 8.2,
+  rateLabel: 'State general rate',
+  rateNote: 'The default is a dated state reference rate, not an address-specific lookup.',
+  ratesAsOf: '2026-07-01',
+  groceryTaxStatus: 'exempt',
+  groceryTaxNote: 'Qualifying grocery food is generally exempt from Texas state sales tax. Prepared food and other excluded products can be taxable; local treatment should be checked separately.',
+  officialSource: 'https://comptroller.texas.gov/',
+  source: 'https://receiptedit.com/sales-tax/texas',
+  attribution: 'Data by ReceiptEdit (https://receiptedit.com). Attribution required.'
+}
+exit 0

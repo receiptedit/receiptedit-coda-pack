@@ -1,0 +1,48 @@
+### npx coda execute test/live_pack.ts Layouts
+[
+  {
+    name: 'Classic invoice',
+    id: 'classic',
+    kind: 'invoice',
+    description: 'Clean A4/Letter invoice with a header band, bill-to block and line item table.',
+    documentTypes: [
+      'invoice',
+      'quote',
+      'estimate',
+      'proforma',
+      'credit_note',
+      'purchase_order',
+      'packing_slip'
+    ]
+  },
+  {
+    name: 'Modern invoice',
+    id: 'modern',
+    kind: 'invoice',
+    description: 'Minimal invoice with a large total and a colored accent line.',
+    documentTypes: [
+      'invoice',
+      'quote',
+      'estimate',
+      'proforma',
+      'credit_note',
+      'purchase_order',
+      'packing_slip'
+    ]
+  },
+  {
+    name: 'Thermal receipt',
+    id: 'thermal',
+    kind: 'receipt',
+    description: 'Narrow 80 mm till-roll style receipt in a monospaced font.',
+    documentTypes: [ 'receipt', 'donation_receipt', 'rent_receipt' ]
+  },
+  {
+    name: 'Simple receipt',
+    id: 'simple',
+    kind: 'receipt',
+    description: 'Full-page payment receipt with a paid stamp, for services and online sales.',
+    documentTypes: [ 'receipt', 'donation_receipt', 'rent_receipt' ]
+  }
+]
+exit 0
